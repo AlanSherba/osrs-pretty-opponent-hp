@@ -1,6 +1,6 @@
 # Pretty Opponent HP Bar
 
-A sprite-based replacement for RuneLite's built-in opponent information overlay, made to fit in with the old school interface.
+A sprite-based replacement for RuneLite's built-in opponent information overlay, made to fit in with the oldschool interface.
 
 Enabling this will disable the original opponent information plugin.
 
@@ -10,7 +10,7 @@ Enabling this will disable the original opponent information plugin.
 
 Minimal customization is provided. The HP bar animates, with extra impact effects when max hitting or dealing a large % of max HP.
 
-- Impact effects can be disabled
+- Impact effects can be disabled.
 - Animations are done at 25 fps to fit in with the oldschool vibe, but can be uncapped.
 
 ![A goblin taking damage](docs/goblin-fight.gif)
